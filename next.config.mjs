@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/2026',
+  basePath: '/catalyst-deck',
   reactStrictMode: true,
   images: {
     unoptimized: true,
